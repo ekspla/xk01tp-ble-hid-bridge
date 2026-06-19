@@ -1,0 +1,28 @@
+# --- Build output (Zephyr / NCS / west) ---
+build/
+build_*/
+**/build/
+twister-out/
+twister-out.*/
+
+# --- Compiled / linked artifacts ---
+*.hex
+*.bin
+*.elf
+*.map
+*.o
+*.obj
+
+# --- DFU / firmware packages (regenerated from source) ---
+*.zip
+
+# --- west / Zephyr workspace ---
+.west/
+*.bak
+
+# --- Editor / IDE ---
+.vscode/
+
+# --- OS cruft ---
+.DS_Store
+Thumbs.db
