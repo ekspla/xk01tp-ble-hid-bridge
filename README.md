@@ -51,14 +51,7 @@ Two non-obvious things about this specific dongle, both handled in
 
 ## How it works
 
-```
- roBa (ZMK, BLE peripheral)                 nRF52840 dongle                    PC
- ┌───────────────────────┐   BLE HID    ┌───────────────────────────┐  USB HID ┌─────┐
- │ keyboard / mouse /     │ ───────────▶│ BLE central (bt_hogp)      │ ────────▶│ HID │
- │ consumer reports       │  (HoGP)     │  → USB HID device          │ (1 ms)   │ dev │
- └───────────────────────┘             │  transparent report forward│          └─────┘
-                                        └───────────────────────────┘
-```
+![Transparent BLE-HID (HoGP) to USB-HID bridge — data flow: roBa to nRF52840 dongle to PC](docs/img/flow.png)
 
 - Scans for the HID service (UUID `0x1812`), connects, pairs (Just Works + LESC),
   bonds, discovers HIDS, and subscribes to every input report.
