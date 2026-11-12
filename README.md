@@ -1,5 +1,10 @@
 # ble-hid-usb-bridge
 
+** NOTE: This is a fork/modified version for use with ProtoArk's XK01 TP sold on EC sites. **
+
+** See [Report Maps](report_maps.md) for details. **
+
+
 A **transparent BLE-HID → USB-HID bridge** for a bare-metal nRF52840 USB dongle.
 
 The dongle connects to a Bluetooth Low Energy keyboard/mouse as a BLE **central**,
