@@ -355,7 +355,16 @@ static void merge_le16_sat(uint8_t *dst, const uint8_t *inc)
 	int32_t add = (int16_t)sys_get_le16(inc);
 	int32_t sum = CLAMP(cur + add, -32768, 32767);
 
-	sys_put_le16(dst, (uint16_t)(int16_t)sum);
+	sys_put_le16((uint16_t)(int16_t)sum, dst);
+}
+
+static void merge_8_sat(uint8_t *dst, const uint8_t *inc)
+{
+	int8_t cur = (int8_t)dst[0];
+	int8_t add = (int8_t)inc[0];
+	int16_t sum = CLAMP(cur + add, -128, 128);
+
+	dst[0] = (int8_t)sum;
 }
 
 /* hid_lock 保持下で呼ぶこと。EP が空いていればキューから 1 本 pop して送る。
@@ -970,8 +979,8 @@ static uint8_t hogp_notify_cb(struct bt_hogp *hogp,
 				hid_q[i].buf[1] = data[0];           /* buttons: 最新で上書き */
 				merge_le16_sat(&hid_q[i].buf[2], &data[1]);  /* X */
 				merge_le16_sat(&hid_q[i].buf[4], &data[3]);  /* Y */
-				merge_le16_sat(&hid_q[i].buf[6], &data[5]);  /* wheel */
-				merge_le16_sat(&hid_q[i].buf[8], &data[7]);  /* pan */
+				merge_8_sat(&hid_q[i].buf[6], &data[5]); /* wheel */
+				merge_8_sat(&hid_q[i].buf[7], &data[6]); /* pan */
 
 				hid_pump();
 				k_spin_unlock(&hid_lock, key);
