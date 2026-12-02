@@ -966,7 +966,7 @@ static uint8_t hogp_notify_cb(struct bt_hogp *hogp,
 	 * head へは移動しない。未送信 id3 が無ければ下の通常 append(新規1本目)へフォールスルー。 */
 	if (is_roba_mouse) {
 		for (uint8_t i = q_tail; i != q_head; i = (i + 1) % HID_Q_LEN) {
-			if (hid_q[i].len == 10 && hid_q[i].buf[0] == 3) {
+			if (hid_q[i].len == 8 && hid_q[i].buf[0] == 2) {
 				hid_q[i].buf[1] = data[0];           /* buttons: 最新で上書き */
 				merge_le16_sat(&hid_q[i].buf[2], &data[1]);  /* X */
 				merge_le16_sat(&hid_q[i].buf[4], &data[3]);  /* Y */
