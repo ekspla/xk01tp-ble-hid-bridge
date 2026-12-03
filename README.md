@@ -4,7 +4,7 @@
 
 ** See [Report Maps](report_maps.md) for details. **
 
-** For iClever's IC-BK08 KB, go to [an other brranch](https://github.com/ekspla/xk01tp-ble-hid-bridge/tree/iclever_bk08_kb). **
+** For iClever's IC-BK08 KB, go to [an other branch](https://github.com/ekspla/xk01tp-ble-hid-bridge/tree/iclever_bk08_kb). **
 
 
 A **transparent BLE-HID → USB-HID bridge** for a bare-metal nRF52840 USB dongle.
