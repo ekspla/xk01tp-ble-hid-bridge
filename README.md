@@ -1,6 +1,6 @@
 # ble-hid-usb-bridge
 
-** NOTE: This is a fork/modified version for use with ProtoArk's XK01 TP sold on EC sites. **
+** NOTE: This is a fork/modified version for use with iClever's IC-BK08 KB sold on EC sites. **
 
 ** See [Report Maps](report_maps.md) for details. **
 
