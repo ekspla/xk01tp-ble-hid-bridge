@@ -266,6 +266,7 @@ ID(5) = Mouse, 8\*1+12\*2+8\*1+8\*1=48 bits = 6 bytes
 ID(6) = Digitizer, (1\*2+6\*1+12\*1+12\*1)+(1\*2+6\*1+12\*1+12\*1)+(1\*2+6\*1+12\*1+12\*1)+(1\*2+6\*1+12\*1+12\*1)+1\*1+15\*1+16\*1+1\*1+7\*1
  = 168 bits = 21 bytes 
 
+**Caveat: Do not subscribe to the non-existent digitizer (rep_id 6).** 
 
 ## roBa
 
