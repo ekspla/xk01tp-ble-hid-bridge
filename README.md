@@ -1,10 +1,10 @@
 # ble-hid-usb-bridge
 
-** NOTE: This is a fork/modified version for use with ProtoArk's XK01 TP sold on EC sites. **
+** NOTE: This is a fork/modified version for use with ProtoArc's XK01 TP (a foldable BLE keyboard with touchpad) sold on EC sites. **
 
 ** See [Report Maps](report_maps.md) for details. **
 
-** For iClever's IC-BK08 KB, go to [an other branch](https://github.com/ekspla/xk01tp-ble-hid-bridge/tree/iclever_bk08_kb). **
+** For iClever's IC-BK08 KB (another popular one on EC sites), go to [an other branch](https://github.com/ekspla/xk01tp-ble-hid-bridge/tree/iclever_bk08_kb). **
 
 
 A **transparent BLE-HID → USB-HID bridge** for a bare-metal nRF52840 USB dongle.
